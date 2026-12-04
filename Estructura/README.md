@@ -53,3 +53,11 @@ Con la aguja directa el recorrido es el del servo, de 40° a 120° según el ins
 ## Horizonte
 
 El horizonte del tablero mueve solo el alabeo. Lleva tres piezas: el disco de cielo y tierra, el plato, que va pegado al eje del servo, y el chasis fijo, recortado para que no choque con el plato. Están en `Horizonte_artificial`, junto con el dibujo del disco en PDF para imprimir en papel.
+
+## Quién hizo esta parte
+
+Thomas Lehmann: restauración mecánica y montaje.
+
+- Restauré la chapa original del tablero del S-55 para que pueda recibir los instrumentos.
+- Armé los instrumentos con sus carcasas, tapas, placas del servo y engranajes.
+- Monté los instrumentos sobre la chapa.
