@@ -13,3 +13,11 @@ Cada documento está en PDF para leer y en Word para cambiarlo.
 Si solo querés usar el tablero, leé el manual de usuario. Si querés saber cómo funciona por dentro o arreglarlo, leé la carpeta técnica.
 
 Los PDF también se pueden bajar desde nuestra página: https://proyecto-h08.github.io/
+
+## Quién hizo esta parte
+
+Agustín Merodo: relevamiento, montaje y documentación.
+
+- Relevé el tablero del Sikorsky S-55: qué instrumento va en cada lugar de la chapa.
+- Ayudé a montar los instrumentos sobre el tablero.
+- Ordené y completé la documentación de esta carpeta: carpeta técnica, carpeta de campo, manual de usuario e historias de usuario.
